@@ -473,6 +473,13 @@ class SettingTab extends PluginSettingTab {
 				desc: 'Show the Players button under the clocks. With DM Screen installed it shares them to your players\' phones; without it, it says what DM Screen does.',
 				control: { type: 'toggle', key: 'playersButton', defaultValue: true },
 			},
+			{
+				name: 'More from the same maker',
+				desc: 'DM Screen, Mapsmith Pro, Solo Oracle Pro and Bulkhead, the four paid tools, come together in one bundle on itch.',
+				render: (setting) => {
+					setting.descEl.createDiv().createEl('a', { text: 'The Tabletop Toolkit on itch', href: 'https://bulkhead.bananafest-destiny.com/go/bundle/tabletop-clocks-settings' });
+				},
+			},
 		];
 	}
 	getControlValue(key: string): unknown {
