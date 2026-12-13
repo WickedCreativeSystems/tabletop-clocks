@@ -120,7 +120,7 @@ https://github.com/walkertbrown/tabletop-clocks
 
 ## On your players' phones
 
-[DM Screen](https://github.com/walkertbrown/dm-screen), from the same maker, shows these clocks on your players' phones, ticking as you tick them. They open a link or a QR code in any phone browser, with nothing to install. DM Screen is paid ($12 once, on itch.io) with a free one-hour trial. Tabletop Clocks stays free.
+[DM Screen](https://github.com/walkertbrown/dm-screen), from the same maker, shows these clocks on your players' phones, ticking as you tick them. They open a link or a QR code in any phone browser, with nothing to install. DM Screen is paid ($12 once, [on itch.io](https://bulkhead.bananafest-destiny.com/go/dm-screen/tabletop-clocks-readme)) with a free one-hour trial. Tabletop Clocks stays free.
 
 With DM Screen installed, the **Players** button under the clocks starts sharing, with the open note's clocks on their phones.
 
